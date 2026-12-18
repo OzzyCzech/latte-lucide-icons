@@ -9,7 +9,7 @@
 			"homepage": "https://www.ozana.cz/"
 		}
 	],
-	"tags": [
+	"keywords": [
 		"latte",
 		"latte-templates",
 		"lucide",
@@ -28,6 +28,7 @@
 		"nette/schema": "^1.2"
 	},
 	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"config": {
 		"sort-packages": true
 	},
@@ -36,6 +37,5 @@
 			"OzzyCzech\\LucideIcons\\": "src/"
 		}
 	},
-	"scripts": {
-	}
+	"scripts": {}
 }
